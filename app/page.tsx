@@ -77,32 +77,34 @@ export default function Home() {
 
       {/* ===== CONTACT ===== */}
       <section id="contact">
-        <h2>Contact</h2>
+       <h2>Contact</h2>
 
-        <div className="contact-links">
-          <a
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=vignesh.pothu0923@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Email
-          </a>
+<div className="contact-links">
+  <a href="mailto:vignesh.pothu0923@gmail.com">
+    Email
+  </a>
 
-          <a
-            href="https://www.linkedin.com/in/vigneshp23/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            LinkedIn
-          </a>
+  <a
+    href="https://www.linkedin.com/in/vigneshp23/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    LinkedIn
+  </a>
 
-          <a
-            href="https://github.com/vigneshPothu23/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-          </a>
+  <a
+    href="https://github.com/vigneshPothu23/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    GitHub
+  </a>
+
+  <a href="tel:+916303110511">
+    +91 6303110511
+  </a>
+</div>
+
         </div>
       </section>
 
