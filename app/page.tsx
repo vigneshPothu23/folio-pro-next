@@ -14,7 +14,7 @@ export default function Home() {
     <h1>Vignesh Pothu</h1>
     <p>Turning complex problems into reliable, data-backed software solutions.</p>
   </div>
-  
+ 
   <div className="hero-image">
     <img src="/profile.jpg" alt="Vignesh Pothu" />
   </div>
@@ -30,7 +30,7 @@ export default function Home() {
           <p>Emotion and sarcasm detection using machine learning and NLP techniques.</p>
           <div className="project-links">
             <a
-              href="https://github.com/YOUR_USERNAME/NLP_PROJECT_REPO"
+              href="https://github.com/vigneshPothu23/mental-health-monitoring-social-media"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -51,7 +51,7 @@ export default function Home() {
           <p>Data analysis using SQL and Excel to study user behavior and trends.</p>
           <div className="project-links">
             <a
-              href="https://github.com/YOUR_USERNAME/CYCLISTIC_PROJECT_REPO"
+              href="https://github.com/vigneshPothu23/Cyclistic-BikeShare-2024-Data-Analysis"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -65,7 +65,7 @@ export default function Home() {
           <p>Java desktop application for managing books, users, and transactions.</p>
           <div className="project-links">
             <a
-              href="https://github.com/YOUR_USERNAME/LIBRARY_PROJECT_REPO"
+              href="https://github.com/vigneshPothu23/Library_Management_project"
               target="_blank"
               rel="noopener noreferrer"
             >
